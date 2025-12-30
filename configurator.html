@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riverworks Configurator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="logo" href="index.html">RIVERWORKS</a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="models.html">Models</a>
+      <a href="technology.html">Technology</a>
+      <a href="lighting.html">Lighting</a>
+      <a href="configurator.html">Configurator</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="models.html">Explore</a>
+      <a class="btn btn-primary" href="configurator.html">Request</a>
+    </div>
+
+    <div class="lang">
+      <a href="index.html">EN</a>
+      <a href="de/index.html">DE</a>
+      <a href="fr/index.html">FR</a>
+      <a href="hu/index.html">HU</a>
+    </div>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu" hidden>
+    <a href="models.html">Models</a>
+    <a href="technology.html">Technology</a>
+    <a href="lighting.html">Lighting</a>
+    <a href="configurator.html">Configurator</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary mobile-cta" href="configurator.html">Request configuration</a>
+
+    <div class="lang-mobile">
+      <a href="index.html">English</a>
+      <a href="de/index.html">Deutsch</a>
+      <a href="fr/index.html">Français</a>
+      <a href="hu/index.html">Magyar</a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+<section class="section">
+  <div class="kicker">CONFIGURATOR</div>
+  <h1 class="h1">Request Configuration</h1>
+  <p class="lead">Pick a model and options. This page is intentionally simple — you can connect it to email or a form later.</p>
+</section>
+
+<section class="section">
+  <div class="card">
+    <form name="riverworks-config" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+        <input type="hidden" name="form-name" value="riverworks-config" />
+        <p style="display:none;">
+          <label>Don’t fill this out: <input name="bot-field" /></label>
+        </p>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Model</label>
+        <select name="model" required style="width:100%; height:44px; border-radius:14px; border:1px solid rgba(15,17,19,.16); padding:0 12px; font-weight:600;">
+          <option value="S">Riverworks S</option>
+          <option value="M">Riverworks M</option>
+          <option value="L">Riverworks L</option>
+        </select>
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Options</label>
+        <div class="muted" style="display:grid; gap:10px;">
+          <label><input type="checkbox" name="opt_ato" value="yes" /> ATO (Auto Top-Off)</label>
+          <label><input type="checkbox" name="opt_light" value="Week Aqua T90 Pro" /> Lighting: Week Aqua T90 Pro</label>
+          <label><input type="checkbox" name="opt_panels" value="yes" /> Custom furniture panels</label>
+          <label><input type="checkbox" name="opt_glued_plumbing" value="yes" /> Professionally glued plumbing</label>
+          <label><input type="checkbox" name="opt_delivery_install" value="yes" /> Delivery &amp; installation</label>
+        </div>
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Name</label>
+        <input name="name" required type="text" placeholder="Your name" style="width:100%; height:44px; border-radius:14px; border:1px solid rgba(15,17,19,.16); padding:0 12px; font-weight:600;" />
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Email</label>
+        <input name="email" required type="email" placeholder="name@email.com" style="width:100%; height:44px; border-radius:14px; border:1px solid rgba(15,17,19,.16); padding:0 12px; font-weight:600;" />
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Country</label>
+        <input name="country" type="text" placeholder="Switzerland / Hungary / ..." style="width:100%; height:44px; border-radius:14px; border:1px solid rgba(15,17,19,.16); padding:0 12px; font-weight:600;" />
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Room setup</label>
+        <div class="muted" style="display:grid; gap:10px;">
+          <label><input type="radio" name="placement" value="Wall" /> Wall placement</label>
+          <label><input type="radio" name="placement" value="Room divider" /> Room divider</label>
+          <label><input type="radio" name="placement" value="Not sure" checked /> Not sure yet</label>
+        </div>
+
+        <div style="height:16px;"></div>
+
+        <label style="display:block; font-weight:700; margin-bottom:8px;">Message</label>
+        <textarea name="message" rows="6" placeholder="Tell us your room size, preferred style, and any constraints (delivery, stairs, etc.)." style="width:100%; border-radius:14px; border:1px solid rgba(15,17,19,.16); padding:12px; font-weight:600;"></textarea>
+
+        <div style="height:18px;"></div>
+
+        <button class="btn btn-primary" type="submit">Send request</button>
+        <span class="muted" style="margin-left:10px;">You’ll receive a reply with next steps.</span>
+      </form>
+  </div>
+</section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo">RIVERWORKS</div>
+      <div class="footer-small">Designed for real flow.</div>
+    </div>
+
+    <div class="footer-small">
+      <div>© <span id="y"></span> Riverworks</div>
+      <div>Prototype in progress · Specifications finalized</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>

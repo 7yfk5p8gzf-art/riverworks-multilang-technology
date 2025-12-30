@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riverworks — Thank you</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="logo" href="index.html">RIVERWORKS</a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="models.html">Models</a>
+      <a href="technology.html">Technology</a>
+      <a href="lighting.html">Lighting</a>
+      <a href="configurator.html">Configurator</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="models.html">Explore</a>
+      <a class="btn btn-primary" href="configurator.html">Request</a>
+    </div>
+
+    <div class="lang">
+      <a href="index.html">EN</a>
+      <a href="de/index.html">DE</a>
+      <a href="fr/index.html">FR</a>
+      <a href="hu/index.html">HU</a>
+    </div>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu" hidden>
+    <a href="models.html">Models</a>
+    <a href="technology.html">Technology</a>
+    <a href="lighting.html">Lighting</a>
+    <a href="configurator.html">Configurator</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary mobile-cta" href="configurator.html">Request configuration</a>
+
+    <div class="lang-mobile">
+      <a href="index.html">English</a>
+      <a href="de/index.html">Deutsch</a>
+      <a href="fr/index.html">Français</a>
+      <a href="hu/index.html">Magyar</a>
+    </div>
+
+  </div>
+</header>
+<main>
+  <div class="container">
+
+<section class="section">
+  <div class="kicker">THANK YOU</div>
+  <h1 class="h1">Request received</h1>
+  <p class="lead">Thanks — we received your configuration request. We’ll get back to you soon with next steps.</p>
+
+  <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
+    <a class="btn btn-primary" href="models.html">Back to Models</a>
+    <a class="btn btn-ghost" href="index.html">Home</a>
+  </div>
+</section>
+
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo">RIVERWORKS</div>
+      <div class="footer-small">Designed for real flow.</div>
+    </div>
+
+    <div class="footer-small">
+      <div>© <span id="y"></span> Riverworks</div>
+      <div>Prototype in progress · Specifications finalized</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>
